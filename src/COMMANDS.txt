@@ -1,0 +1,152 @@
+# ⚡ أوامر سريعة - Technicfile Deployment
+
+## 📋 للنسخ المباشر:
+
+---
+
+### 🚀 Git Setup (المرة الأولى فقط):
+
+```bash
+git init
+git add .
+git commit -m "Initial commit - Technicfile System"
+git branch -M main
+```
+
+---
+
+### 🔗 ربط GitHub Repository:
+
+بعد إنشاء repository على GitHub، استبدل YOUR_USERNAME و YOUR_REPO_NAME:
+
+```bash
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+git push -u origin main
+```
+
+مثال:
+```bash
+git remote add origin https://github.com/mycompany/technicfile-system.git
+git push -u origin main
+```
+
+---
+
+### 🔄 تحديثات مستقبلية:
+
+عند تعديل الكود:
+
+```bash
+git add .
+git commit -m "تحديث النظام - وصف التعديل"
+git push
+```
+
+---
+
+### 📦 تثبيت Dependencies (محلياً):
+
+```bash
+npm install
+```
+
+---
+
+### 🧪 تشغيل محلي للاختبار:
+
+```bash
+npm run dev
+```
+
+سيعمل على: http://localhost:5173
+
+---
+
+### 🏗️ Build للإنتاج:
+
+```bash
+npm run build
+```
+
+---
+
+### 👀 معاينة Build:
+
+```bash
+npm run preview
+```
+
+---
+
+### 🔍 فحص الكود:
+
+```bash
+npm run lint
+```
+
+---
+
+## 🌐 روابط للنشر:
+
+### Vercel (موصى به):
+https://vercel.com
+
+### Netlify (بديل):
+https://netlify.com
+
+### GitHub:
+https://github.com/new
+
+---
+
+## 🔐 بيانات تسجيل الدخول (Demo):
+
+### مستخدم عادي:
+```
+Username: user
+Password: user123
+```
+
+### مسؤول (Admin):
+```
+Username: admin
+Password: admin123
+```
+
+---
+
+## 📝 ملاحظات:
+
+- جميع الأوامر يجب تنفيذها في Terminal/Command Prompt
+- يجب أن تكون في مجلد المشروع
+- تأكد من تثبيت Git و Node.js على جهازك
+
+---
+
+## 🆘 مشاكل شائعة وحلولها:
+
+### "git: command not found"
+حل: حمّل Git من https://git-scm.com
+
+### "npm: command not found"
+حل: حمّل Node.js من https://nodejs.org
+
+### "permission denied"
+حل (Mac/Linux):
+```bash
+chmod +x deploy.sh
+```
+
+### إعادة ضبط Git:
+```bash
+git remote remove origin
+# ثم أعد إضافة origin
+```
+
+---
+
+## 💡 نصائح:
+
+- احفظ هذا الملف للرجوع إليه
+- انسخ الأوامر كما هي
+- غيّر فقط YOUR_USERNAME و YOUR_REPO_NAME
